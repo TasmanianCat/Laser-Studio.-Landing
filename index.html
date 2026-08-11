@@ -1,0 +1,1422 @@
+<!doctype html>
+<html class="scroll-smooth" lang="ru" style="scroll-padding-top: 80px">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>Laser Beauty Elite — Лазерная эпиляция нового поколения</title>
+
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'on-primary-fixed-variant': '#871747',
+              background: '#fff8f8',
+              'outline-variant': '#dcbfc5',
+              'surface-variant': '#eae0e2',
+              secondary: '#775a1a',
+              'tertiary-container': '#4a4946',
+              'on-tertiary-fixed': '#1c1c19',
+              'on-secondary-fixed': '#271900',
+              'inverse-primary': '#ffb1c6',
+              outline: '#897176',
+              'secondary-container': '#fed489',
+              'on-error': '#ffffff',
+              'tertiary-fixed': '#e6e2dd',
+              'on-secondary': '#ffffff',
+              'surface-container-highest': '#eae0e2',
+              'surface-bright': '#fff8f8',
+              'on-surface-variant': '#564146',
+              'primary-fixed': '#ffd9e1',
+              'primary-fixed-dim': '#ffb1c6',
+              'surface-tint': '#a7315f',
+              'surface-container-low': '#fcf1f3',
+              'secondary-fixed': '#ffdea5',
+              'surface-container-high': '#f0e5e8',
+              'tertiary-fixed-dim': '#c9c6c1',
+              'inverse-surface': '#352f31',
+              'on-primary-container': '#ff9cb9',
+              'error-container': '#ffdad6',
+              'on-tertiary-fixed-variant': '#484743',
+              surface: '#fff8f8',
+              'inverse-on-surface': '#f9eef1',
+              'surface-container': '#f6ebee',
+              tertiary: '#343330',
+              'on-tertiary': '#ffffff',
+              'secondary-fixed-dim': '#e9c178',
+              'on-tertiary-container': '#bbb8b4',
+              'on-surface': '#1f1a1c',
+              'on-error-container': '#93000a',
+              'primary-container': '#8b1a4a',
+              'on-primary': '#ffffff',
+              'surface-dim': '#e2d7da',
+              error: '#ba1a1a',
+              'surface-container-lowest': '#ffffff',
+              'on-secondary-container': '#785a1b',
+              'on-primary-fixed': '#3f001c',
+              'on-secondary-fixed-variant': '#5d4202',
+              primary: '#6a0033',
+              'on-background': '#1f1a1c',
+            },
+
+            borderRadius: {
+              DEFAULT: '0.125rem',
+              lg: '0.25rem',
+              xl: '0.5rem',
+              full: '0.75rem',
+            },
+
+            spacing: {
+              'margin-desktop': '80px',
+              'container-max': '1280px',
+              'margin-mobile': '24px',
+              gutter: '24px',
+              unit: '8px',
+              'section-gap': '120px',
+            },
+
+            fontFamily: {
+              'h2-desktop': ['Montserrat'],
+              'h1-desktop': ['Montserrat'],
+              'label-md': ['Montserrat'],
+              'h2-mobile': ['Montserrat'],
+              caption: ['Montserrat'],
+              'h1-mobile': ['Montserrat'],
+              'body-md': ['Montserrat'],
+              'body-lg': ['Montserrat'],
+              eyebrow: ['Montserrat'],
+            },
+
+            fontSize: {
+              'h2-desktop': [
+                '44px',
+                {
+                  lineHeight: '1.2',
+                  letterSpacing: '-0.01em',
+                  fontWeight: '500',
+                },
+              ],
+              'h1-desktop': [
+                '72px',
+                {
+                  lineHeight: '1.1',
+                  letterSpacing: '-0.02em',
+                  fontWeight: '600',
+                },
+              ],
+              'label-md': [
+                '14px',
+                {
+                  lineHeight: '1.4',
+                  fontWeight: '500',
+                },
+              ],
+              'h2-mobile': [
+                '32px',
+                {
+                  lineHeight: '1.2',
+                  letterSpacing: '0',
+                  fontWeight: '500',
+                },
+              ],
+              caption: [
+                '12px',
+                {
+                  lineHeight: '1.4',
+                  fontWeight: '400',
+                },
+              ],
+              'h1-mobile': [
+                '48px',
+                {
+                  lineHeight: '1.1',
+                  letterSpacing: '-0.01em',
+                  fontWeight: '600',
+                },
+              ],
+              'body-md': [
+                '16px',
+                {
+                  lineHeight: '1.6',
+                  fontWeight: '400',
+                },
+              ],
+              'body-lg': [
+                '18px',
+                {
+                  lineHeight: '1.6',
+                  fontWeight: '400',
+                },
+              ],
+              eyebrow: [
+                '14px',
+                {
+                  lineHeight: '1',
+                  letterSpacing: '0.15em',
+                  fontWeight: '600',
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        font-family: 'Montserrat', sans-serif;
+        background-color: #fdf9f4;
+        overflow-x: hidden;
+      }
+
+      .lux-border {
+        border: 1px solid rgba(198, 161, 91, 0.3);
+      }
+
+      .lux-border-bottom {
+        border-bottom: 1px solid rgba(198, 161, 91, 0.3);
+      }
+
+      h1 {
+        overflow-wrap: break-word;
+      }
+
+      /*
+         * Единый контейнер для всех секций.
+         * Максимальная ширина контента — 1280px.
+         */
+      .section-container {
+        width: 100%;
+        max-width: 1280px;
+        margin-inline: auto;
+      }
+
+      /*
+         * Цены на мобильных устройствах:
+         * первая колонка — название,
+         * вторая — зарезервированное место для цены.
+         */
+      .pricing-item {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 88px;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .pricing-name {
+        min-width: 0;
+        overflow-wrap: break-word;
+      }
+
+      .pricing-price {
+        width: 88px;
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      @media (max-width: 767px) {
+        .text-h1-desktop {
+          font-size: 34px !important;
+          line-height: 1.2 !important;
+        }
+
+        .text-h1-mobile {
+          font-size: 34px !important;
+          line-height: 1.2 !important;
+        }
+
+        .text-h2-desktop {
+          font-size: 26px !important;
+        }
+
+        .text-h2-mobile {
+          font-size: 26px !important;
+        }
+
+        .pricing-item {
+          gap: 1rem;
+        }
+
+        .pricing-name {
+          font-size: 15px !important;
+          line-height: 1.4 !important;
+        }
+
+        .pricing-price {
+          font-size: 17px !important;
+        }
+      }
+
+      @media (min-width: 768px) and (max-width: 1023px) {
+        .text-h1-desktop {
+          font-size: 44px !important;
+        }
+
+        .text-h1-mobile {
+          font-size: 44px !important;
+        }
+      }
+
+      .mobile-menu {
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in-out;
+      }
+
+      .mobile-menu.open {
+        transform: translateX(0);
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+
+  <body class="text-on-surface font-body-md antialiased overflow-x-hidden">
+    <!-- Header -->
+    <nav
+      class="fixed top-0 w-full px-margin-mobile md:px-margin-desktop z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 transition-all duration-300"
+    >
+      <div
+        class="flex justify-between items-center h-20 max-w-container-max mx-auto"
+      >
+        <a
+          class="font-h2-desktop text-[20px] md:text-[24px] tracking-tighter text-primary font-semibold shrink-0"
+          href="#"
+        >
+          Laser Beauty Elite
+        </a>
+
+        <div class="hidden lg:flex items-center gap-4 xl:gap-8 overflow-hidden">
+          <a
+            class="font-body-md text-[13px] xl:text-label-md tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap"
+            href="#about"
+            >О нас</a
+          >
+          <a
+            class="font-body-md text-[13px] xl:text-label-md tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap"
+            href="#technology"
+            >Технология</a
+          >
+          <a
+            class="font-body-md text-[13px] xl:text-label-md tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap"
+            href="#services"
+            >Услуги</a
+          >
+          <a
+            class="font-body-md text-[13px] xl:text-label-md tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap"
+            href="#results"
+            >Результаты</a
+          >
+          <a
+            class="font-body-md text-[13px] xl:text-label-md tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap"
+            href="#pricing"
+            >Цены</a
+          >
+          <a
+            class="font-body-md text-[13px] xl:text-label-md tracking-wider uppercase text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap"
+            href="#contacts"
+            >Контакты</a
+          >
+        </div>
+
+        <a
+          class="hidden lg:inline-flex bg-primary text-on-primary font-label-md text-[13px] xl:text-label-md uppercase px-4 xl:px-6 py-3 rounded-lg hover:opacity-90 transition-all duration-300 active:scale-95 text-center whitespace-nowrap shrink-0"
+          href="#contacts"
+        >
+          Записаться
+        </a>
+
+        <button
+          class="lg:hidden text-primary p-2"
+          id="mobile-menu-btn"
+          type="button"
+          aria-label="Открыть меню"
+        >
+          <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div
+      class="fixed inset-0 bg-surface z-40 mobile-menu pt-24 px-6 flex flex-col gap-6 lg:hidden"
+      id="mobile-menu-overlay"
+    >
+      <a
+        class="font-body-md text-lg tracking-wider uppercase text-on-surface hover:text-primary transition-colors"
+        href="#about"
+        onclick="closeMenu()"
+        >О нас</a
+      >
+      <a
+        class="font-body-md text-lg tracking-wider uppercase text-on-surface hover:text-primary transition-colors"
+        href="#technology"
+        onclick="closeMenu()"
+        >Технология</a
+      >
+      <a
+        class="font-body-md text-lg tracking-wider uppercase text-on-surface hover:text-primary transition-colors"
+        href="#services"
+        onclick="closeMenu()"
+        >Услуги</a
+      >
+      <a
+        class="font-body-md text-lg tracking-wider uppercase text-on-surface hover:text-primary transition-colors"
+        href="#results"
+        onclick="closeMenu()"
+        >Результаты</a
+      >
+      <a
+        class="font-body-md text-lg tracking-wider uppercase text-on-surface hover:text-primary transition-colors"
+        href="#pricing"
+        onclick="closeMenu()"
+        >Цены</a
+      >
+      <a
+        class="font-body-md text-lg tracking-wider uppercase text-on-surface hover:text-primary transition-colors"
+        href="#contacts"
+        onclick="closeMenu()"
+        >Контакты</a
+      >
+
+      <a
+        class="mt-4 bg-primary text-on-primary font-label-md text-label-md uppercase px-6 py-4 rounded-lg text-center"
+        href="#contacts"
+        onclick="closeMenu()"
+      >
+        Записаться
+      </a>
+    </div>
+
+    <main class="pt-20">
+      <!-- Hero -->
+      <section
+        class="relative min-h-[90vh] flex items-center pt-12 pb-16 md:pt-24 md:pb-section-gap px-margin-mobile md:px-margin-desktop overflow-hidden"
+      >
+        <div class="section-container">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center w-full"
+          >
+            <div
+              class="lg:col-span-6 z-10 space-y-6 md:space-y-8 order-2 lg:order-1 mt-8 lg:mt-0 reveal"
+            >
+              <span
+                class="font-eyebrow text-eyebrow text-secondary uppercase block"
+              >
+                LASER HAIR REMOVAL
+              </span>
+
+              <h1
+                class="font-h1-mobile md:font-h1-desktop text-h1-mobile md:text-h1-desktop text-on-surface"
+              >
+                Лазерная эпиляция нового поколения
+              </h1>
+
+              <p
+                class="font-body-lg text-body-lg text-on-surface-variant max-w-md"
+              >
+                Безопасная и эффективная технология для гладкой кожи.
+                Современное оборудование, профессиональные специалисты и
+                индивидуальный подход к каждому клиенту.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-6 pt-4">
+                <a
+                  class="inline-flex justify-center text-center bg-primary text-on-primary font-label-md text-label-md uppercase px-8 py-4 rounded-lg hover:opacity-90 transition-all cursor-pointer w-full sm:w-auto"
+                  href="#contacts"
+                >
+                  Записаться
+                </a>
+
+                <a
+                  class="inline-flex justify-center text-center border border-primary text-primary font-label-md text-label-md uppercase px-8 py-4 rounded-lg hover:bg-primary/5 transition-all cursor-pointer w-full sm:w-auto"
+                  href="#technology"
+                >
+                  Узнать о технологии
+                </a>
+              </div>
+            </div>
+
+            <div
+              class="lg:col-span-6 relative h-[40vh] sm:h-[50vh] lg:h-[75vh] w-full order-1 lg:order-2 reveal"
+            >
+              <div
+                class="absolute inset-0 bg-surface-container-low rounded-xl overflow-hidden lux-border"
+              >
+                <img
+                  class="w-full h-full object-cover"
+                  src="https://lh3.googleusercontent.com/aida/AP1WRLvMqh3dpBLHIorxTmOFWF4rpomEelAIdIUkvSzB_XoLCcDMvOrrt2hZfem61NAjBKD-ppQ9hxnXVK7wieD7uq3-8K2IhZ-UkL4H0uJBZUT3DFdbsSCMkqYufh6tWjtXi1iBQ0WIYNS3oDLBLfrQ1EGQu1u5ruoK6y9WtOiH8iXwUwbr4dZOwqEMIboFy2g3o7VEx4XE1ob5-AxuRenMmPrcWpx22ZDrjTWQk1Iw3YAmLpeX-etjv2yyzjs"
+                  alt="Процедура лазерной эпиляции"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust Strip -->
+      <section
+        class="py-12 bg-surface-container px-margin-mobile md:px-margin-desktop reveal"
+      >
+        <div class="section-container">
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="flex flex-col items-center text-center space-y-3">
+              <span class="material-symbols-outlined text-primary text-4xl"
+                >verified_user</span
+              >
+              <span class="font-label-md text-label-md text-on-surface">
+                Сертифицированные специалисты
+              </span>
+            </div>
+
+            <div class="flex flex-col items-center text-center space-y-3">
+              <span class="material-symbols-outlined text-primary text-4xl"
+                >science</span
+              >
+              <span class="font-label-md text-label-md text-on-surface">
+                Современное оборудование
+              </span>
+            </div>
+
+            <div class="flex flex-col items-center text-center space-y-3">
+              <span class="material-symbols-outlined text-primary text-4xl"
+                >spa</span
+              >
+              <span class="font-label-md text-label-md text-on-surface">
+                Комфортная процедура
+              </span>
+            </div>
+
+            <div class="flex flex-col items-center text-center space-y-3">
+              <span class="material-symbols-outlined text-primary text-4xl"
+                >task_alt</span
+              >
+              <span class="font-label-md text-label-md text-on-surface">
+                Проверенный результат
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section
+        class="py-16 md:py-section-gap px-margin-mobile md:px-margin-desktop reveal"
+        id="about"
+      >
+        <div class="section-container">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+            <div
+              class="relative h-[350px] md:h-[500px] rounded-xl overflow-hidden lux-border order-2 lg:order-1"
+            >
+              <img
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida/AP1WRLtXA7S_N8CND7hu2PQmuPcyWieZbODUEZvNLVFT6QvDKZBaTjDY4BLpJogDgHxDbwkxq_nPtUuJ6TMKq0uyNBsyByYSCyJ4L76Scq-NgojAHv2W2919lJsRsgdBscrAalaZpD1VTU8X7S76OR-klE4ojcO7mSXQWFcmE5stULIMGNJI4l_eqkbwzBKIOZjZg6Q0YCPqjJFoEUhaMSMVgg-o0Bbbf9wE3i-xmXA5M5cdSj98i_C8gXGpp58"
+                alt="Интерьер студии Laser Beauty Elite"
+              />
+            </div>
+
+            <div class="space-y-6 order-1 lg:order-2">
+              <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+                О СТУДИИ
+              </span>
+
+              <h2
+                class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+              >
+                Красота начинается с профессионального подхода
+              </h2>
+
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Мы создали пространство, где профессиональный подход сочетается
+                с атмосферой спокойствия и комфорта. В Laser Beauty Elite мы
+                используем современное оборудование и подбираем параметры
+                процедуры с учётом индивидуальных особенностей клиента.
+              </p>
+
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Наша задача — сделать процедуру максимально комфортной и помочь
+                вам добиться заметного и долгосрочного уменьшения роста волос.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technology -->
+      <section
+        class="py-16 md:py-section-gap bg-surface-container-low px-margin-mobile md:px-margin-desktop reveal"
+        id="technology"
+      >
+        <div class="section-container">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+            <div class="space-y-6">
+              <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+                Технология
+              </span>
+
+              <h2
+                class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+              >
+                Современная технология для вашей кожи
+              </h2>
+
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                В Laser Beauty Elite используется современное лазерное
+                оборудование. Параметры процедуры подбираются индивидуально с
+                учётом особенностей кожи и зоны обработки.
+              </p>
+
+              <ul class="space-y-4 pt-4">
+                <li class="flex items-start gap-4">
+                  <span class="material-symbols-outlined text-primary mt-1">
+                    check_circle
+                  </span>
+
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    <strong>Комфортная процедура:</strong>
+                    система охлаждения помогает снизить дискомфорт во время
+                    обработки.
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <span class="material-symbols-outlined text-primary mt-1">
+                    check_circle
+                  </span>
+
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    <strong>Постепенный результат:</strong>
+                    первые изменения могут быть заметны уже после первых
+                    процедур.
+                  </p>
+                </li>
+
+                <li class="flex items-start gap-4">
+                  <span class="material-symbols-outlined text-primary mt-1">
+                    check_circle
+                  </span>
+
+                  <p class="font-body-md text-body-md text-on-surface-variant">
+                    <strong>Индивидуальные параметры:</strong>
+                    специалист подбирает настройки с учётом особенностей кожи и
+                    волос.
+                  </p>
+                </li>
+              </ul>
+            </div>
+
+            <!-- На мобильных устройствах карточки идут друг под другом -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div
+                class="bg-surface p-6 rounded-xl lux-border text-center space-y-4 h-full"
+              >
+                <span
+                  class="material-symbols-outlined text-primary text-4xl block"
+                >
+                  ac_unit
+                </span>
+
+                <h3 class="font-h2-mobile text-xl text-on-surface">
+                  Мощное охлаждение
+                </h3>
+
+                <p class="font-caption text-caption text-on-surface-variant">
+                  До -5°C во время вспышки
+                </p>
+              </div>
+
+              <div
+                class="bg-surface p-6 rounded-xl lux-border text-center space-y-4 h-full"
+              >
+                <span
+                  class="material-symbols-outlined text-primary text-4xl block"
+                >
+                  speed
+                </span>
+
+                <h3 class="font-h2-mobile text-xl text-on-surface">
+                  Высокая скорость
+                </h3>
+
+                <p class="font-caption text-caption text-on-surface-variant">
+                  До 10 вспышек в секунду
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section
+        class="py-16 md:py-section-gap px-margin-mobile md:px-margin-desktop reveal"
+        id="services"
+      >
+        <div class="section-container space-y-12">
+          <div class="text-center space-y-4">
+            <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+              Услуги
+            </span>
+
+            <h2
+              class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+            >
+              Зоны эпиляции
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div
+              class="bg-surface-container-low p-8 lux-border rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors duration-300"
+            >
+              <h3 class="font-h2-mobile text-h2-mobile text-on-surface mb-2">
+                Лицо
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Деликатная обработка зоны над верхней губой, подбородка и щёк.
+              </p>
+            </div>
+
+            <div
+              class="bg-surface-container-low p-8 lux-border rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors duration-300"
+            >
+              <h3 class="font-h2-mobile text-h2-mobile text-on-surface mb-2">
+                Подмышечные впадины
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Быстрая процедура для гладкой кожи и комфортного ощущения.
+              </p>
+            </div>
+
+            <div
+              class="bg-surface-container-low p-8 lux-border rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors duration-300"
+            >
+              <h3 class="font-h2-mobile text-h2-mobile text-on-surface mb-2">
+                Бикини
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Классическое и глубокое бикини с индивидуальным подбором
+                параметров.
+              </p>
+            </div>
+
+            <div
+              class="bg-surface-container-low p-8 lux-border rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors duration-300"
+            >
+              <h3 class="font-h2-mobile text-h2-mobile text-on-surface mb-2">
+                Ноги
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Обработка голеней или ног полностью для гладкой кожи.
+              </p>
+            </div>
+
+            <div
+              class="bg-surface-container-low p-8 lux-border rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors duration-300"
+            >
+              <h3 class="font-h2-mobile text-h2-mobile text-on-surface mb-2">
+                Руки
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Обработка рук с учётом индивидуальных особенностей кожи и волос.
+              </p>
+            </div>
+
+            <div
+              class="bg-surface-container-low p-8 lux-border rounded-xl flex flex-col justify-between hover:bg-surface-container transition-colors duration-300"
+            >
+              <h3 class="font-h2-mobile text-h2-mobile text-on-surface mb-2">
+                Спина
+              </h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Эффективная обработка зоны спины для более гладкой кожи.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Results -->
+      <section
+        class="py-16 md:py-section-gap bg-surface px-margin-mobile md:px-margin-desktop reveal"
+        id="results"
+      >
+        <div class="section-container space-y-12">
+          <div class="text-center space-y-4 max-w-2xl mx-auto">
+            <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+              Результаты
+            </span>
+
+            <h2
+              class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+            >
+              Заметный результат курса
+            </h2>
+
+            <p class="font-body-md text-body-md text-on-surface-variant">
+              Примеры результатов клиентов после курса лазерной эпиляции.
+              Результат зависит от индивидуальных особенностей и соблюдения
+              рекомендаций специалиста.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Изображения результатов остаются без изменений -->
+            <!-- Result 1 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — до"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC19XPQN8ZiG09pvuvEt4_ZHrTPsbWw0rJcFsZxrXAZQkng-cb35sjAHqvFruyQjBF7sTkCvGiR16ycDjVpCkciKuvHWC0eVUvELGI9rTWFrwqz_6I89bF67z8NMzvWXLS6abWwepqjsi_rd5EPyUNQ3lmTnHnW1ymveOyjz2ptlaDa5uj3KdH5whDHzSRrI4b03jUr-GzESoyK5xkHzkK8KxiFQal-bx4zfTSLGotzRrcSFt84rUKd"
+              />
+              <div
+                class="absolute bottom-2 left-2 bg-surface/80 px-2 py-1 rounded text-xs font-bold"
+              >
+                ДО
+              </div>
+            </div>
+
+            <!-- Result 2 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — после"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvQyKg1Ihm3k5rHtvQun4HxsIozpvAEYURf7bwztwxJ1lhjVfPT54_ITFt9RMtOhqYqI8azmG0ZDrYvz_tQjMBNA-HoqNXgE2AKi9JxBc6WFjsNGZaUgrotCEuraUgqqZBGMbM26XL18m8W7Ptlq-xIif5UM7iGOQMZKPdcfNLwldD1aB2wRF0VqiHwpm8-_xIiUdwMNQiSUnaW2FiMOzisRpYKXikpAXf4xsZggxTqs948roxABlx"
+              />
+              <div
+                class="absolute bottom-2 right-2 bg-primary text-on-primary px-2 py-1 rounded text-xs font-bold"
+              >
+                ПОСЛЕ
+              </div>
+            </div>
+
+            <!-- Result 3 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — до"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgaHTt-8X-CIRCDaqbFMPQDrnwy3wJ8ZKSaKTLWcfc6DH3qV3pFZLBt2wXayTUWhdqYOEcY2rmott96VphZjGIcYbhJVYySaw8ZMVq52-22qUXskakh0wVEV6xdGXd1mX1dclDkaA64-_1bbXthERtWXK52GyTNpDGy0Dot36RU7km0qgLPeSggV7WMCxq8DMCSOhUh0-nozToOBv2-x3lLRqKsUtIt1Jj6yfqICVD0g4OvAJSUh17"
+              />
+              <div
+                class="absolute bottom-2 left-2 bg-surface/80 px-2 py-1 rounded text-xs font-bold"
+              >
+                ДО
+              </div>
+            </div>
+
+            <!-- Result 4 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — после"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnBTsojwUma_wtLEoLtou9bNgh0b4W5lLefrueQjTV_lkAiZSLOn3rXxIoNcemZKyPFA0QkLksrZRljjrQ36N_QB3OylFM9K1gBdbJtXmAU7VoWFKbbAqGBNnFpQF3wSlAK_qqQUtWzKiqpNL0Mne_y2NphvqJwu0WsIxXd4WQXZshfBIJfKxNBK-uIxTFwfHiz3tnfD7P3VzbfTrxqIXFhQNd3QAoFaVGBZEccMcppPPiiZ_esfuN"
+              />
+              <div
+                class="absolute bottom-2 right-2 bg-primary text-on-primary px-2 py-1 rounded text-xs font-bold"
+              >
+                ПОСЛЕ
+              </div>
+            </div>
+
+            <!-- Result 5 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — до"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCF7fbihsdec2gAD3rDz9YuEUFbImaxn49T5ZuGdoRp8T56l0P1OLwRcTU6sS6X_sxarl0y9Q272iPG_P30KjESEILNZZGAH5mLoooxly6e7SJfMr7a9eqpZxZFbuzYDr9SDxlMbM2Sj9VeO63FF7QhtMzNVg3YUa992nAEESPgqW6XB-mFnq37Cvw31rRacHpOUbGY9CHNSyPvCddL3WKezSsoeJ6Il3LPUNNke-ux64NeyEgtT6Ip"
+              />
+              <div
+                class="absolute bottom-2 left-2 bg-surface/80 px-2 py-1 rounded text-xs font-bold"
+              >
+                ДО
+              </div>
+            </div>
+
+            <!-- Result 6 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — после"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDogymoEoa03yQPINkzY0g_fh9Q_S2TTlxqW8Qd_LafvyjHN9Xxc9059OzZiFkHhZ7rqtIvkNquCI4uuwwICHD60iK851Rsb2kH6kUdC1gdHHLavGoQZe2A-xsTIRK_rvE2ixN8Y05bKYYvxTvl76t5okHLYQ3zBhQlUg5mfpeXwuXX71OILqJxN_zXT_SnIo5ZItQp7106e6PCCFGtavYnr1M6Z9cB2ChzH3uYsAaw9GHNe_Y1YMYP"
+              />
+              <div
+                class="absolute bottom-2 right-2 bg-primary text-on-primary px-2 py-1 rounded text-xs font-bold"
+              >
+                ПОСЛЕ
+              </div>
+            </div>
+
+            <!-- Result 7 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — до"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-htu823hwhGjinHeFXK5K3QwUc337p64aXMGz2NKfhvmzTS-W74AHPwb0UeLjdcr3QFqq-wtrb_zQJ7LPv40df5w9fGZwQBnHJ_DrgNwVU8V33p_9KGTelI4Ji3iQQIzbyjVOXjp_s2OqQjsi0x0UMfti4R437COUXJRCLPs6PWzHRwqjcyJbxm4L6rW5HHJ7rLdLp3EUJxXOF4D3PYb6i-14vXy5mzvVLwgZm833GlG0cJkO0yIE"
+              />
+              <div
+                class="absolute bottom-2 left-2 bg-surface/80 px-2 py-1 rounded text-xs font-bold"
+              >
+                ДО
+              </div>
+            </div>
+
+            <!-- Result 8 -->
+            <div
+              class="relative rounded-xl overflow-hidden lux-border h-[300px]"
+            >
+              <img
+                alt="Результат лазерной эпиляции — после"
+                class="w-full h-full object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVfsFEX1nhr_vGn641SIzJXmngJwaY6iMOJd4MsFKjycZBXLdEybFgvbq0exApV0GmpJm-T-f4ODmwhhLhQZKP_jJhYYeDkDMjXucHAAH-CG-hrI_LYFswa7SzI-6d-ZrvCAPPUG6MWIOCp33-D6qKWSIvVRjqmJTB61MoLdIKui5OP4xtqbNIiudpueNfnUxQOnHNHGAKxbhGPbvjQi2O014c2gWq_9HU69zZDM95tsCL3iQYPOUG"
+              />
+              <div
+                class="absolute bottom-2 right-2 bg-primary text-on-primary px-2 py-1 rounded text-xs font-bold"
+              >
+                ПОСЛЕ
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Process -->
+      <section
+        class="py-16 md:py-section-gap bg-surface-container-low px-margin-mobile md:px-margin-desktop reveal"
+        id="process"
+      >
+        <div class="section-container space-y-12">
+          <div class="text-center space-y-4">
+            <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+              Процесс
+            </span>
+
+            <h2
+              class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+            >
+              Как проходит процедура
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+            <div
+              class="hidden md:block absolute top-12 left-1/6 right-1/6 h-px bg-outline-variant/50"
+            ></div>
+
+            <div
+              class="bg-surface p-8 rounded-xl lux-border text-center space-y-4 relative z-10"
+            >
+              <div
+                class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto text-xl font-bold font-h2-desktop"
+              >
+                1
+              </div>
+
+              <h3 class="font-h2-mobile text-2xl text-on-surface">
+                Консультация
+              </h3>
+
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Специалист оценивает особенности зоны обработки, кожи и волос и
+                подбирает подходящие параметры процедуры.
+              </p>
+            </div>
+
+            <div
+              class="bg-surface p-8 rounded-xl lux-border text-center space-y-4 relative z-10"
+            >
+              <div
+                class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto text-xl font-bold font-h2-desktop"
+              >
+                2
+              </div>
+
+              <h3 class="font-h2-mobile text-2xl text-on-surface">
+                Подготовка
+              </h3>
+
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Специалист подготавливает зону обработки и проверяет выбранные
+                параметры перед началом процедуры.
+              </p>
+            </div>
+
+            <div
+              class="bg-surface p-8 rounded-xl lux-border text-center space-y-4 relative z-10"
+            >
+              <div
+                class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center mx-auto text-xl font-bold font-h2-desktop"
+              >
+                3
+              </div>
+
+              <h3 class="font-h2-mobile text-2xl text-on-surface">Эпиляция</h3>
+
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Проводится обработка выбранной зоны. Система охлаждения помогает
+                сделать процедуру максимально комфортной.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section
+        class="py-16 md:py-section-gap px-margin-mobile md:px-margin-desktop reveal"
+        id="pricing"
+      >
+        <div class="section-container space-y-12">
+          <div class="text-center space-y-4">
+            <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+              Цены
+            </span>
+
+            <h2
+              class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+            >
+              Стоимость процедур
+            </h2>
+          </div>
+
+          <div class="max-w-3xl mx-auto space-y-4">
+            <div
+              class="pricing-item py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors px-4 rounded-lg"
+            >
+              <span
+                class="pricing-name font-body-lg text-body-lg font-medium text-on-surface"
+              >
+                Подмышечные впадины
+              </span>
+              <span
+                class="pricing-price font-h2-mobile text-xl text-primary font-semibold"
+              >
+                1 500 ₽
+              </span>
+            </div>
+
+            <div
+              class="pricing-item py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors px-4 rounded-lg"
+            >
+              <span
+                class="pricing-name font-body-lg text-body-lg font-medium text-on-surface"
+              >
+                Глубокое бикини
+              </span>
+              <span
+                class="pricing-price font-h2-mobile text-xl text-primary font-semibold"
+              >
+                3 500 ₽
+              </span>
+            </div>
+
+            <div
+              class="pricing-item py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors px-4 rounded-lg"
+            >
+              <span
+                class="pricing-name font-body-lg text-body-lg font-medium text-on-surface"
+              >
+                Голени (включая колени)
+              </span>
+              <span
+                class="pricing-price font-h2-mobile text-xl text-primary font-semibold"
+              >
+                3 000 ₽
+              </span>
+            </div>
+
+            <div
+              class="pricing-item py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors px-4 rounded-lg"
+            >
+              <span
+                class="pricing-name font-body-lg text-body-lg font-medium text-on-surface"
+              >
+                Ноги полностью
+              </span>
+              <span
+                class="pricing-price font-h2-mobile text-xl text-primary font-semibold"
+              >
+                5 500 ₽
+              </span>
+            </div>
+
+            <div
+              class="pricing-item py-4 border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors px-4 rounded-lg bg-surface-container"
+            >
+              <span
+                class="pricing-name font-body-lg text-body-lg font-medium text-on-surface"
+              >
+                Комплекс «Всё тело»
+                <span class="text-xs text-primary ml-1 uppercase font-semibold">
+                  Выгодно
+                </span>
+              </span>
+
+              <span
+                class="pricing-price font-h2-mobile text-xl text-primary font-semibold"
+              >
+                8 900 ₽
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section
+        class="py-16 md:py-section-gap bg-surface-container px-margin-mobile md:px-margin-desktop reveal"
+        id="faq"
+      >
+        <div class="section-container">
+          <div class="text-center space-y-4 mb-12">
+            <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+              FAQ
+            </span>
+
+            <h2
+              class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+            >
+              Частые вопросы
+            </h2>
+          </div>
+
+          <div class="max-w-3xl mx-auto space-y-6">
+            <details class="group bg-surface rounded-lg lux-border">
+              <summary
+                class="flex items-center justify-between gap-6 p-6 cursor-pointer text-on-surface font-body-lg font-medium"
+              >
+                <span>Это больно?</span>
+                <span
+                  class="material-symbols-outlined transition duration-300 group-open:-rotate-180 text-primary"
+                >
+                  expand_more
+                </span>
+              </summary>
+
+              <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+                Ощущения во время процедуры индивидуальны. Современная система
+                охлаждения помогает снизить дискомфорт, поэтому для большинства
+                клиентов процедура проходит комфортно.
+              </div>
+            </details>
+
+            <details class="group bg-surface rounded-lg lux-border">
+              <summary
+                class="flex items-center justify-between gap-6 p-6 cursor-pointer text-on-surface font-body-lg font-medium"
+              >
+                <span>Сколько сеансов нужно для результата?</span>
+                <span
+                  class="material-symbols-outlined transition duration-300 group-open:-rotate-180 text-primary"
+                >
+                  expand_more
+                </span>
+              </summary>
+
+              <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+                Количество процедур индивидуально и зависит от зоны обработки,
+                особенностей волос и кожи. Специалист сможет сориентировать вас
+                после консультации.
+              </div>
+            </details>
+
+            <details class="group bg-surface rounded-lg lux-border">
+              <summary
+                class="flex items-center justify-between gap-6 p-6 cursor-pointer text-on-surface font-body-lg font-medium"
+              >
+                <span>Как подготовиться к процедуре?</span>
+                <span
+                  class="material-symbols-outlined transition duration-300 group-open:-rotate-180 text-primary"
+                >
+                  expand_more
+                </span>
+              </summary>
+
+              <div class="px-6 pb-6 text-on-surface-variant font-body-md">
+                Обычно рекомендуется удалить волосы бритвой за день или в день
+                процедуры. Воск и эпилятор перед курсом лазерной эпиляции
+                использовать не рекомендуется. Также следует учитывать
+                рекомендации специалиста относительно загара и ухода за кожей.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. Final CTA -->
+      <section
+        class="py-16 md:py-section-gap bg-primary-container px-margin-mobile md:px-margin-desktop text-center reveal"
+      >
+        <div class="max-w-3xl mx-auto space-y-8">
+          <h2
+            class="font-h1-mobile md:font-h1-desktop text-h1-mobile md:text-h1-desktop text-on-primary"
+          >
+            Готовы сделать первый шаг к гладкой коже?
+          </h2>
+
+          <p class="font-body-lg text-body-lg text-on-primary/80">
+            Позвоните нам — ответим на ваши вопросы и бесплатно проконсультируем
+            перед процедурой.
+          </p>
+
+          <a
+            class="inline-flex items-center justify-center bg-on-primary text-primary font-label-md text-label-md uppercase px-8 py-4 rounded-lg hover:opacity-90 transition-all w-full sm:w-auto"
+            href="tel:+79991234567"
+          >
+            Позвонить нам
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 13. Footer / Contacts -->
+    <footer
+      class="bg-surface-container-low dark:bg-surface-container-lowest w-full py-16 md:py-section-gap border-t border-outline-variant/20 transition-all duration-200 reveal"
+      id="contacts"
+    >
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+      >
+        <!-- Section heading -->
+        <div class="text-center space-y-4 mb-12">
+          <span class="font-eyebrow text-eyebrow text-secondary uppercase">
+            Контакты
+          </span>
+
+          <h2
+            class="font-h2-mobile md:font-h2-desktop text-h2-mobile md:text-h2-desktop text-on-surface"
+          >
+            Свяжитесь с нами
+          </h2>
+        </div>
+
+        <!-- Map + contact information -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+          <!-- Map -->
+          <div class="rounded-xl overflow-hidden lux-border min-h-[350px]">
+            <iframe
+              width="100%"
+              height="100%"
+              loading="lazy"
+              allowfullscreen
+              src="https://www.openstreetmap.org/export/embed?bbox=92.82391548156738%2C55.99137262333102%2C92.93721199035646%2C56.03407491481631&layer=mapnik&marker=56.012729669867184%2C92.88056373596191"
+              style="border: 0; min-height: 350px"
+              title="Карта расположения Laser Beauty Elite"
+            ></iframe>
+          </div>
+
+          <!-- Contact information -->
+          <div
+            class="bg-surface rounded-xl lux-border p-8 md:p-10 flex flex-col justify-center gap-6"
+          >
+            <div class="space-y-3">
+              <div
+                class="font-h2-mobile text-h2-mobile font-semibold text-primary dark:text-primary-fixed-dim"
+              >
+                Laser Beauty Elite
+              </div>
+
+              <p
+                class="font-body-md text-body-md text-on-surface-variant max-w-md"
+              >
+                Премиальная студия лазерной эпиляции. CLINICAL PRECISION, QUIET
+                LUXURY.
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <h3
+                class="font-label-md text-label-md font-semibold text-on-surface"
+              >
+                Телефон
+              </h3>
+
+              <a
+                class="font-body-lg text-body-lg text-primary hover:underline"
+                href="tel:+79991234567"
+              >
+                +7 (999) 123-45-67
+              </a>
+            </div>
+
+            <div class="space-y-3">
+              <h3
+                class="font-label-md text-label-md font-semibold text-on-surface"
+              >
+                Адрес
+              </h3>
+
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                Красноярск, проспект Мира, дом №
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="mt-12 pt-8 border-t border-outline-variant/20 text-center">
+          <p class="font-caption text-caption text-on-surface-variant">
+            © <span id="current-year"></span> Laser Beauty Elite. CLINICAL
+            PRECISION, QUIET LUXURY.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a
+      class="fixed bottom-8 right-8 bg-surface p-3 rounded-full lux-border shadow-md text-primary hover:bg-surface-container transition-all z-50 opacity-0 translate-y-4 pointer-events-none duration-300"
+      href="#"
+      id="back-to-top"
+      aria-label="Вернуться наверх"
+    >
+      <span class="material-symbols-outlined block"> arrow_upward </span>
+    </a>
+
+    <script>
+      // ----------------------------------------
+      // Mobile Menu
+      // ----------------------------------------
+
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const menuOverlay = document.getElementById('mobile-menu-overlay');
+      const body = document.body;
+
+      let menuOpen = false;
+
+      menuBtn.addEventListener('click', () => {
+        menuOpen = !menuOpen;
+
+        if (menuOpen) {
+          menuOverlay.classList.add('open');
+
+          menuBtn.innerHTML =
+            '<span class="material-symbols-outlined text-3xl">close</span>';
+
+          menuBtn.setAttribute('aria-label', 'Закрыть меню');
+          body.style.overflow = 'hidden';
+        } else {
+          closeMenu();
+        }
+      });
+
+      function closeMenu() {
+        menuOpen = false;
+        menuOverlay.classList.remove('open');
+
+        menuBtn.innerHTML =
+          '<span class="material-symbols-outlined text-3xl">menu</span>';
+
+        menuBtn.setAttribute('aria-label', 'Открыть меню');
+        body.style.overflow = '';
+      }
+
+      // ----------------------------------------
+      // Back to Top
+      // ----------------------------------------
+
+      const backToTopBtn = document.getElementById('back-to-top');
+
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+          backToTopBtn.classList.remove(
+            'opacity-0',
+            'translate-y-4',
+            'pointer-events-none',
+          );
+
+          backToTopBtn.classList.add(
+            'opacity-100',
+            'translate-y-0',
+            'pointer-events-auto',
+          );
+        } else {
+          backToTopBtn.classList.add(
+            'opacity-0',
+            'translate-y-4',
+            'pointer-events-none',
+          );
+
+          backToTopBtn.classList.remove(
+            'opacity-100',
+            'translate-y-0',
+            'pointer-events-auto',
+          );
+        }
+      });
+
+      // ----------------------------------------
+      // Reveal Animations
+      // ----------------------------------------
+
+      document.addEventListener('DOMContentLoaded', () => {
+        const observerOptions = {
+          root: null,
+          rootMargin: '0px',
+          threshold: 0.1,
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('active');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, observerOptions);
+
+        const revealElements = document.querySelectorAll('.reveal');
+
+        revealElements.forEach((element) => {
+          observer.observe(element);
+        });
+
+        // ----------------------------------------
+        // Dynamic Copyright Year
+        // ----------------------------------------
+
+        const currentYear = document.getElementById('current-year');
+
+        if (currentYear) {
+          currentYear.textContent = new Date().getFullYear();
+        }
+      });
+    </script>
+  </body>
+</html>
